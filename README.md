@@ -19,3 +19,10 @@ print(ngrok.connect(8501).public_url)
 
 ## Limitations
 Scanned PDFs are not supported (no OCR). Model output should be reviewed before use.
+
+## Demo
+![Upload and parse](screenshots/upload.png)
+![Extracted data](screenshots/results.png)
+
+## Running on Kaggle
+![Kaggle cell](screenshots/kaggle.png)
