@@ -22,7 +22,7 @@ Scanned PDFs are not supported (no OCR). Model output should be reviewed before 
 
 ## Demo
 ![Upload and parse](screenshots/upload.png)
-![Extracted data](screenshots/results.png)
+![Extracted data](screenshots/result.png)
 
 ## Running on Kaggle
-![Kaggle cell](screenshots/kaggle.png)
+![Kaggle cell](screenshots/run.png)
